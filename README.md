@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2497-maximum-matching-of-players-with-trainers](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2497-maximum-matching-of-players-with-trainers) |
 | [2509-minimize-xor](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2509-minimize-xor) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [2829-determine-the-minimum-sum-of-a-k-avoiding-array](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2829-determine-the-minimum-sum-of-a-k-avoiding-array) |
 | [3151-minimum-processing-time](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3151-minimum-processing-time) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3273-minimum-amount-of-damage-dealt-to-bob](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3273-minimum-amount-of-damage-dealt-to-bob) |
@@ -510,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2402-maximum-xor-after-operations](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2402-maximum-xor-after-operations) |
 | [2525-count-number-of-distinct-integers-after-reverse-operations](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2525-count-number-of-distinct-integers-after-reverse-operations) |
 | [2652-sum-multiples](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2652-sum-multiples) |
+| [2829-determine-the-minimum-sum-of-a-k-avoiding-array](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2829-determine-the-minimum-sum-of-a-k-avoiding-array) |
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3233-find-the-count-of-numbers-which-are-not-special) |
 | [3360-stone-removal-game](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3371-harshad-number](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3371-harshad-number) |
