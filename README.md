@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2133-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2133-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2187-minimum-time-to-complete-trips](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2187-minimum-time-to-complete-trips) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
+| [2256-minimum-average-difference](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2290-removing-minimum-number-of-magic-beans](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2290-removing-minimum-number-of-magic-beans) |
 | [2365-task-scheduler-ii](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2365-task-scheduler-ii) |
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
@@ -598,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1829-maximum-xor-for-each-query](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1829-maximum-xor-for-each-query) |
+| [2256-minimum-average-difference](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2290-removing-minimum-number-of-magic-beans](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2290-removing-minimum-number-of-magic-beans) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2438-range-product-queries-of-powers](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2438-range-product-queries-of-powers) |
