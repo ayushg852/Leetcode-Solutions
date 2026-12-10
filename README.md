@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
+| [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
 | [4083-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4083-stable-subarrays-with-equal-boundary-and-interior-sum) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4284-smallest-stable-index-i](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4284-smallest-stable-index-i) |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3838-path-existence-queries-in-a-graph-i](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3838-path-existence-queries-in-a-graph-i) |
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
+| [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
 | [4083-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4083-stable-subarrays-with-equal-boundary-and-interior-sum) |
 ## String
 |  |
