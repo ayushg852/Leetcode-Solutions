@@ -21,9 +21,9 @@ public:
             ans=max(ans,l[i-1]+1);
             if(i<n-1)
             ans=max(ans,r[i+1]+1);
-            if(i>0&&i<n-2&&nums[i-1]%2==nums[i+1]%2&&nums[i+1]-nums[i-1]==2*(nums[i+2]-nums[i+1]))
+            if(i>0&&i<n-2&&nums[i+1]-nums[i-1]==2*(nums[i+2]-nums[i+1]))
             ans=max(ans,2+r[i+1]);
-            if(i>1&&i<n-1&&nums[i-1]%2==nums[i+1]%2&&2*(nums[i-1]-nums[i-2])==nums[i+1]-nums[i-1])
+            if(i>1&&i<n-1&&2*(nums[i-1]-nums[i-2])==nums[i+1]-nums[i-1])
             ans=max(ans,2+l[i-1]);
             if(i>1&&i<n-2&&nums[i-1]-nums[i-2]==nums[i+2]-nums[i+1]&&nums[i+1]-nums[i-1]==2*(nums[i-1]-nums[i-2]))
             ans=max(ans,l[i-1]+r[i+1]+1);
