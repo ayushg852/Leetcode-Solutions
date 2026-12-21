@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0820-find-eventual-safe-states](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0820-find-eventual-safe-states) |
+| [0886-possible-bipartition](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1202-smallest-string-with-swaps](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0820-find-eventual-safe-states](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0820-find-eventual-safe-states) |
+| [0886-possible-bipartition](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1514-path-with-maximum-probability](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1514-path-with-maximum-probability) |
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
 | [2582-minimum-score-of-a-path-between-two-cities](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2582-minimum-score-of-a-path-between-two-cities) |
@@ -470,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0820-find-eventual-safe-states](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0820-find-eventual-safe-states) |
+| [0886-possible-bipartition](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1202-smallest-string-with-swaps](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
@@ -485,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0886-possible-bipartition](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1202-smallest-string-with-swaps](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
@@ -846,4 +850,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0075-sort-colors) |
+## Graph Coloring
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 <!---LeetCode Topics End-->
