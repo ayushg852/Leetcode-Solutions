@@ -7,10 +7,11 @@ public:
         {
             if(nums[i]&1)
             {
+                while(i<j&&nums[j]%2==1)
+                j--;
                 swap(nums[i],nums[j]);
                 j--;
             }
-            else
             i++;
         }
         return nums;
