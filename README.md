@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0849-maximize-distance-to-closest-person](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0849-maximize-distance-to-closest-person) |
 | [0890-find-and-replace-pattern](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0890-find-and-replace-pattern) |
+| [0905-sort-array-by-parity](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0909-stone-game](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0909-stone-game) |
 | [0916-word-subsets](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0916-word-subsets) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0768-partition-labels](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0768-partition-labels) |
 | [0793-swap-adjacent-in-lr-string](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0793-swap-adjacent-in-lr-string) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
+| [0905-sort-array-by-parity](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1881-closest-subsequence-sum](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1881-closest-subsequence-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -302,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0436-find-right-interval](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0436-find-right-interval) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0905-sort-array-by-parity](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1090-largest-values-from-labels](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1090-largest-values-from-labels) |
 | [1202-smallest-string-with-swaps](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
