@@ -427,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2808-minimum-seconds-to-equalize-a-circular-array](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2808-minimum-seconds-to-equalize-a-circular-array) |
 | [3039-apply-operations-to-make-string-empty](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3039-apply-operations-to-make-string-empty) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3121-count-the-number-of-special-characters-ii](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3225-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3225-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -473,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3121-count-the-number-of-special-characters-ii](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3379-score-of-a-string](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3379-score-of-a-string) |
 | [3462-vowels-game-in-a-string](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3462-vowels-game-in-a-string) |
