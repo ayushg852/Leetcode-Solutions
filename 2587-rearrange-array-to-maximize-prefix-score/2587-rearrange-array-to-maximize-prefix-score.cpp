@@ -1,7 +1,7 @@
 class Solution {
 public:
     int maxScore(vector<int>& nums) {
-        sort(nums.rbegin(),nums.rend());
+        sort(nums.begin(),nums.end(),greater<int>());
         int n=nums.size();
         long long p=0;
         int i=0;
