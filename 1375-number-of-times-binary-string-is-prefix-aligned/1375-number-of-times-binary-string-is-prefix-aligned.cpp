@@ -1,12 +1,12 @@
 class Solution {
 public:
     int numTimesAllBlue(vector<int>& flips) {
-        priority_queue<int> q;
+        int m=0;
         int ans=0;
-        for(int i:flips)
+        for(int i=0;i<flips.size();i++)
         {
-            q.push(i);
-            if(q.size()==q.top())
+            m=max(m,flips[i]);
+            if(m==i+1)
             ans++;
         }
         return ans;
