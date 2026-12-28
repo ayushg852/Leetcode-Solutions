@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3909-compare-sums-of-bitonic-parts](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3909-compare-sums-of-bitonic-parts) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4032-longest-subarray-with-at-most-k-distinct-prime-factors) |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
 | [4083-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4083-stable-subarrays-with-equal-boundary-and-interior-sum) |
@@ -684,6 +685,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3546-equal-sum-grid-partition-i](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3546-equal-sum-grid-partition-i) |
 | [3698-split-array-with-minimum-difference](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3698-split-array-with-minimum-difference) |
 | [3751-maximum-frequency-after-subarray-operation](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3751-maximum-frequency-after-subarray-operation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayushg852/Leetcode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4083-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4083-stable-subarrays-with-equal-boundary-and-interior-sum) |
 | [4136-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4136-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [4284-smallest-stable-index-i](https://github.com/ayushg852/Leetcode-Solutions/tree/master/4284-smallest-stable-index-i) |
