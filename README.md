@@ -270,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0945-minimum-increment-to-make-array-unique](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1090-largest-values-from-labels](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1090-largest-values-from-labels) |
 | [1338-reduce-array-size-to-the-half](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1338-reduce-array-size-to-the-half) |
+| [1432-max-difference-you-can-get-from-changing-an-integer](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1432-max-difference-you-can-get-from-changing-an-integer) |
 | [1487-cinema-seat-allocation](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1487-cinema-seat-allocation) |
 | [1558-minimum-numbers-of-function-calls-to-make-target-array](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1558-minimum-numbers-of-function-calls-to-make-target-array) |
 | [1690-maximum-length-of-subarray-with-positive-product](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1690-maximum-length-of-subarray-with-positive-product) |
@@ -626,6 +627,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0909-stone-game](https://github.com/ayushg852/Leetcode-Solutions/tree/master/0909-stone-game) |
 | [1041-robot-bounded-in-circle](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1041-robot-bounded-in-circle) |
 | [1154-day-of-the-year](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1154-day-of-the-year) |
+| [1432-max-difference-you-can-get-from-changing-an-integer](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1432-max-difference-you-can-get-from-changing-an-integer) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayushg852/Leetcode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2031-egg-drop-with-2-eggs-and-n-floors](https://github.com/ayushg852/Leetcode-Solutions/tree/master/2031-egg-drop-with-2-eggs-and-n-floors) |
